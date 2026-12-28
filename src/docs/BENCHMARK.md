@@ -1,4 +1,11 @@
-# TODO - fill this out with help of wandb
+# Benchmark questions
+
+See the [benchmark requirements](../../README.md#benchmark) before preparing results.
+For questions about submitting results or an existing leaderboard entry, ask the
+maintainers in [GitHub Issues](https://github.com/wandb/codesearchnet/issues).
+Keep private data out of public issues and logs.
+
+## Documentation outline
 
 - Some ground rules 
 - Introduction to the leaderboard, with links to wandb docs.  

@@ -38,7 +38,7 @@
   1. Instructions for obtaining large corpora of relevant data
   2. Open source code for a range of baseline models, along with pre-trained weights
   3. Baseline evaluation metrics and utilities.
-  4. Mechanisms to track progress on the community benchmark.  This is hosted by [Weights & Biases](https://www.wandb.com/), which is free for open source projects. TODO: link here to active benchmark?
+  4. Mechanisms to track progress on the community benchmark.  This is hosted by [Forge](https://forge.coreweave.com), which is free for open source projects.
 
 We hope that CodeSearchNet is a good step towards engaging with the broader machine learning and NLP community towards developing new machine learning models that understand source code and natural language. Despite the fact that we described a specific task here, we expect and welcome many other uses of our dataset. 
 
@@ -71,9 +71,9 @@ Since our model architecture is designed to learn a common representation for bo
 
 ## Benchmark
 
-  We are using a community benchmark for this project to encourage collaboration and improve reproducibility.  It is hosted by [Weights & Biases](https://www.wandb.com/) (W&B), which is free for open source projects.  Our entries in the benchmark link to detailed logs of our training and evaluation metrics, as well as model artifacts, and we encourage other participants to provide as much transparency as possible. Here is the current state of the benchmark:
+  We are using a community benchmark for this project to encourage collaboration and improve reproducibility.  It is hosted by [Forge](https://forge.coreweave.com), which is free for open source projects.  Our entries in the benchmark link to detailed logs of our training and evaluation metrics, as well as model artifacts, and we encourage other participants to provide as much transparency as possible. Here is the current state of the benchmark:
 
-  We invite the community to improve on these baselines by submitting PRs with your new performance metrics.  TODO: how does the PR/submission flow interact between W&B leaderboard and this version? Please see these [instructions for submitting to the benchmark](src/docs/BENCHMARK.md).  Some requirements for submission:  
+  Only repository collaborators can open pull requests. See [benchmark questions](src/docs/BENCHMARK.md) for help with submissions. Results must meet the following requirements.
 
   1. Results must be reproducible with clear instructions.
   2. Code must be open sourced and clearly licensed.
@@ -81,9 +81,9 @@ Since our model architecture is designed to learn a common representation for bo
 
 ## How to Contribute
 
-  We are excited to offer the community useful tools&mdash;datasets, baseline models, and a collaboration forum via the Weights & Biases benchmark (TODO: link to active benchmark)&mdash;for the challenging research tasks of learning representations of code and code retrieval using natural language.  We encourage you to contribute by improving on our baseline models, sharing your ideas with others and [submitting your results to the collaborative benchmark](src/docs/BENCHMARK.md).
+  We are excited to offer the community useful tools&mdash;datasets, baseline models, and a [community benchmark](#benchmark)&mdash;for the challenging research tasks of learning representations of code and code retrieval using natural language.  We encourage you to contribute by improving on our baseline models and sharing your ideas with others.
   
-  We anticipate that the community will design custom architectures and use frameworks other than Tensorflow.  Furthermore, we anticipate that additional datasets will be useful.  It is not our intention to integrate these models, approaches, and datasets into this repository as a superset of all available ideas.  Rather, we intend to maintain the baseline models and a central place of reference with links to related repositories from the community.  TODO: link and description of W&B discussion forum?  We are accepting PRs that update the documentation, link to your project(s) with improved benchmarks, fix bugs, or make minor improvements to the code.  Here are [more specific guidelines for contributing to this repository](src/docs/CONTRIBUTING.md).  Please open an issue if you are unsure of the best course of action.  
+  We anticipate that the community will design custom architectures and use frameworks other than Tensorflow.  Furthermore, we anticipate that additional datasets will be useful.  It is not our intention to integrate these models, approaches, and datasets into this repository as a superset of all available ideas.  Rather, we intend to maintain the baseline models and a central place of reference with links to related repositories from the community.  Use [GitHub Issues](https://github.com/wandb/codesearchnet/issues) to suggest documentation updates, share links to projects with improved benchmarks, report bugs, or propose minor improvements to the code.  Here are [more specific guidelines for contributing to this repository](src/docs/CONTRIBUTING.md).  Please open an issue if you are unsure of the best course of action.
 
 # Running the Baseline Model
 
@@ -114,7 +114,7 @@ This step assumes that you have a suitable Nvidia-GPU with [Cuda v9.0](https://d
       ```
       This will drop you into the shell of a Docker container with all necessary dependencies installed, including the code in this repository, along with data that you downloaded in the previous step.  By default you will be placed in the `src/` folder of this GitHub repository.  From here you can execute commands to run the model.
 
-  2. Set up [W&B](https://docs.wandb.com/docs/started.html) (free for open source projects) per the instructions below if you would like to share your results on the community benchmark.  This is optional but highly recommended.
+  2. Set up [Forge](https://docs.coreweave.com/forge-home) (free for open source projects) per the instructions below if you would like to share your results on the community benchmark.  This is optional but highly recommended.
 
   3. The entry point to this model is `src/train.py`.  You can see various options by executing the following command:
       ```
@@ -325,7 +325,7 @@ The size of the raw filtered dataset is 17 GB.
 
 # Related Projects
 
-Here are related projects from the community that leverage these ideas.  PRs featuring other projects are welcome!
+Here are related projects from the community that leverage these ideas.  Suggest other projects in [GitHub Issues](https://github.com/wandb/codesearchnet/issues).
 
 1. [Kubeflow](https://www.kubeflow.org/), [Code Search example](https://github.com/kubeflow/examples/tree/master/code_search).
 
